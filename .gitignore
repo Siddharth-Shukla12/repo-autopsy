@@ -1,0 +1,10 @@
+.vs/
+node_modules/
+dist/
+cdk.out/
+.env
+*.js.map
+*.d.ts
+*.tsbuildinfo
+!vitest.config.ts
+packages/frontend/dist/
